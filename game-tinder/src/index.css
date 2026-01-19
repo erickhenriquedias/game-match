@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700;900&display=swap');
+
+:root {
+  /* Premium Dark Gaming Palette */
+  --bg-dark: #0a0a12;
+  --bg-card: #151520;
+  --primary: #8b5cf6;
+  /* Violet Neon */
+  --secondary: #06b6d4;
+  /* Cyan Neon */
+  --accent: #f43f5e;
+  /* Red/Pink Neon */
+  --text-main: #ffffff;
+  --text-muted: #9ca3af;
+
+  --gradient-main: linear-gradient(135deg, #8b5cf6 0%, #06b6d4 100%);
+  --glow-primary: 0 0 20px rgba(139, 92, 246, 0.5);
+
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  /* For swipe logic later */
+}
+
+h1,
+h2,
+h3,
+button {
+  font-family: 'Orbitron', sans-serif;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px;
+  /* Mobile-first view, like Tinder */
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-dark);
+}
